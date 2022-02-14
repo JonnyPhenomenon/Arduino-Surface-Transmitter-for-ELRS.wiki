@@ -4,7 +4,9 @@ The original title for this was "ExpressLRS 2.4ghz surface radio project" becaus
 _(Surface radios are used for remote control cars, tanks, and boats.  In other words, things that do not fly)_  
 It has since changed to more appropriately reflect the current state of the process.  
 
-Initially we will be working toward making an arduino send commands/inputs from a steering wheel and buttons over uart via crsf protocol to an off-the-shelf ExpressLRS module.  
+_How is this different from the official [ExpressLRS Handset repository](https://github.com/ExpressLRS/Handset)?_ 
+Initially we will be working toward making an arduino send commands/inputs from a steering wheel and buttons over uart via crsf protocol to an off-the-shelf ExpressLRS module. This is a "get it done" solution. So anyone with an arduino should be able to make one. 
+
 Inspired by kkbin505’s Arduino Transmitter for ELRS project https://github.com/kkbin505/Arduino-Transmitter-for-ELRS  
 We will be expanding on some of the work already done by kkbin505, cruwallero, JamesK, r-u-t-r-A, Pawel, the ExpressLRS devs, and probably a lot of others.
 
