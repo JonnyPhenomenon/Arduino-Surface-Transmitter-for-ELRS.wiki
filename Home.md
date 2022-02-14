@@ -94,27 +94,31 @@ https://www.youtube.com/watch?v=JlNLxnsRACE
 https://www.youtube.com/watch?v=c_thrdNynQ0  
 Clever soldering can even add two additional outputs, but a few manufacturers are now making products that have PWM outputs. See Happymodel EPW5 5CH and Matek ELRS-R24-P (also five channel)
 
-Note: An Arduino Nano has 14 gpios. How many on an equivalent stm32 breakout of similar size? Which GPIO’s need to be analog vs digital, high/low?
-**GPIO's required would be what?**
-1 throttle*  
-1 steering*  
-1 Aux switch on/off.*  
-  * these are all transmitted to RX  
+_Note: An Arduino Nano has 14 gpios. How many on an equivalent stm32 breakout of similar size? Which GPIO’s need to be analog vs digital, high/low?_  
+
+**GPIO's required would be what?**  
+1 throttle\*  
+1 steering\*  
+1 Aux switch on/off.\*  
+  \* these are all transmitted to RX  
+
 **More GPIO’s**  
 Keep in mind that these inputs may be used to control an output channel on the RX directly, or to modify one of the signals sent to the controller.  It would be a good idea to create a table of possible uses for any type of input. Like the modes tab in betaflight, where you can say “when this aux input is here, do this, or that, etc. 
 1 **Menu button**, (momentary switch, for opening the setup menu)  
 Trim pots. Assorted. these modify (through software) the message sent to the RX  
-We won’t really need these if we calibrate the inputs appropriately, but they would be nice to have if something like steering alignment changes or whatever.  
+_We won’t really need these if we calibrate the inputs appropriately, but they would be nice to have if something like steering alignment changes or whatever._  
 1 Trim pot for steering center  
 1 trim pot for throttle (center)  
 1 trim pot for acceleration strength/ramp up  
 1 Trim pot for braking strength?  
-Additional switches: can we make them easily configurable for any task? IE  
-1 switch for modes, on/off low speed/high speed.  When off, throttle max is reduced by some factor. When on, full limits are available. MCU should warn, or not allow end stop calibration when switch is off.  
-1 switch for any other option. How do we make it easy to configure? 
+
+**Additional switches:** can we make them easily configurable for any task? IE  
+1 switch for modes, on/off low speed/high speed.  _When off, throttle max is reduced by some factor. When on, full limits are available. MCU should warn, or not allow end stop calibration when switch is off._  
+1 switch for any other option. _How do we make it easy to configure?_ 
+
 **Probably not necessary:**  
-1 A switch for reversing steering - really not needed if radio is configured by firmware, menu, or serial commands.  
-1 Switch for reversing throttle - same as above  
-If we use a jog wheel/encoder with a button for the setup menu. How many pins total?  
+1 A switch for reversing steering - _really not needed if radio is configured by firmware, menu, or serial commands._  
+1 Switch for reversing throttle - _same as above_  
+  
 
 
