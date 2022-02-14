@@ -6,7 +6,7 @@ It has since changed to more appropriately reflect the current state of the proc
 
 Initially we will be working toward making an arduino send commands/inputs from a steering wheel and buttons over uart via crsf protocol to an off-the-shelf ExpressLRS module.  
 Inspired by kkbin505’s Arduino Transmitter for ELRS project https://github.com/kkbin505/Arduino-Transmitter-for-ELRS  
-We will be expanding on some of the work already done by kkbin505, JamesK, cruwallero, Pawel, the ExpressLRS devs, and probably a lot of others. 
+We will be expanding on some of the work already done by kkbin505, cruwallero, JamesK, r-u-t-r-A, Pawel, the ExpressLRS devs, and probably a lot of others.
 
 Please note: Everything below is subject to change…  
 
